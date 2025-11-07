@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.14.0 on win32)" generated="2025-11-07T15:21:13.680456" rpa="false" schemaversion="5">
+<suite id="s1" name="Curso-Robot" source="C:\curso-robot">
+<suite id="s1-s1" name="Tests" source="C:\curso-robot\tests">
+<suite id="s1-s1-s1" name="Preenchimento Incorreto" source="C:\curso-robot\tests\preenchimento_incorreto.robot">
+<test id="s1-s1-s1-t1" name="Verificar se ao não preencher um campo obrigatório, o sistema informa o erro de campo obrigatório" line="10">
+<kw name="Dado que eu acesse o Organo" owner="setup_teardown" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-11-07T15:21:14.283655" level="INFO">Opening browser 'Chrome' to base url 'http://localhost:3000/'.</msg>
+<arg>url=http://localhost:3000/</arg>
+<arg>browser=Chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-11-07T15:21:14.283319" elapsed="2.389612"/>
+</kw>
+<status status="PASS" start="2025-11-07T15:21:14.282310" elapsed="2.390861"/>
+</kw>
+<kw name="Dado que eu clique no botão de criar card sem preencher os campos" owner="cadastro">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-11-07T15:21:16.674495" level="INFO">Clicking element 'id:form-botao'.</msg>
+<arg>${BOTAO_CARD}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-07T15:21:16.674031" elapsed="0.059365"/>
+</kw>
+<status status="PASS" start="2025-11-07T15:21:16.673602" elapsed="0.059985"/>
+</kw>
+<kw name="Então o sistema deve informar erro de campo obrigatório" owner="cadastro">
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2025-11-07T15:21:16.749758" level="INFO">Element 'id:form-nome-erro' is displayed.</msg>
+<arg>id:form-nome-erro</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2025-11-07T15:21:16.734472" elapsed="0.015652"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2025-11-07T15:21:16.764921" level="INFO">Element 'id:form-cargo-erro' is displayed.</msg>
+<arg>id:form-cargo-erro</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2025-11-07T15:21:16.750363" elapsed="0.014881"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2025-11-07T15:21:16.778700" level="INFO">Element 'id:form-times-erro' is displayed.</msg>
+<arg>id:form-times-erro</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2025-11-07T15:21:16.765542" elapsed="0.013410"/>
+</kw>
+<status status="PASS" start="2025-11-07T15:21:16.733990" elapsed="0.045124"/>
+</kw>
+<kw name="Fechar navegador" owner="setup_teardown" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-11-07T15:21:16.780067" elapsed="2.740158"/>
+</kw>
+<status status="PASS" start="2025-11-07T15:21:16.779611" elapsed="2.740805"/>
+</kw>
+<status status="PASS" start="2025-11-07T15:21:14.278983" elapsed="5.241619"/>
+</test>
+<status status="PASS" start="2025-11-07T15:21:13.736382" elapsed="5.788004"/>
+</suite>
+<status status="PASS" start="2025-11-07T15:21:13.732590" elapsed="5.794888"/>
+</suite>
+<status status="PASS" start="2025-11-07T15:21:13.688302" elapsed="5.842968"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Curso-Robot" id="s1" pass="1" fail="0" skip="0">Curso-Robot</stat>
+<stat name="Tests" id="s1-s1" pass="1" fail="0" skip="0">Curso-Robot.Tests</stat>
+<stat name="Preenchimento Incorreto" id="s1-s1-s1" pass="1" fail="0" skip="0">Curso-Robot.Tests.Preenchimento Incorreto</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
